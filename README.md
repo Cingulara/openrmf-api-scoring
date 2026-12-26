@@ -14,7 +14,8 @@ appropriate STIG being saved. See the Documentation in https://github.com/Cingul
 * /swagger/ gives you the API structure.
 
 ## Making your local Docker image
-docker build --rm -t openrmf-api-scoring:0.13 .
+make docker
+make dockerhub
 
 ## creating the user
 * ~/mongodb/bin/mongo 'mongodb://root:myp2ssw0rd@localhost'
